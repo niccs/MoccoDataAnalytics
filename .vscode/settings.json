@@ -1,0 +1,15 @@
+{
+  "sqltools.connections": [
+    {
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "localhost",
+      "port": 5432,
+      "driver": "PostgreSQL",
+      "username": "moco_user",
+      "password": "moco_password",
+      "database": "moco_analytics",
+      "name": "moco-local"
+    }
+  ]
+}

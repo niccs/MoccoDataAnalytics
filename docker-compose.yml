@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: moco_db_poc
+    restart: always
+    environment:
+      - POSTGRES_USER=moco_user
+      - POSTGRES_PASSWORD=moco_password
+      - POSTGRES_DB=moco_analytics
+    ports:
+      - "5432:5432"
+    volumes:
+      - moco_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  moco_postgres_data:
